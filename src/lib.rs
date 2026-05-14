@@ -176,7 +176,7 @@ pub const BACKEND_VERSION: Version = Version(ll::LFS_VERSION);
 /// Note that this is not the same as the littlefs [`LFS_DISK_VERSION`][`ll::LFS_DISK_VERSION`]
 /// constant as this crate uses the multiversion feature to select on-disk version 2.0 instead of
 /// using the latest on-disk version (currently 2.1).
-pub const DISK_VERSION: Version = Version(0x0002_0000);
+pub const DISK_VERSION: Version = Version(0x0002_0001);
 
 /// A littlefs version number.
 #[derive(Clone, Copy, Debug)]
